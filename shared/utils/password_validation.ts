@@ -11,10 +11,13 @@ const ruleMap: Record<PasswordValidationRule, RegExp> = {
 };
 
 const ruleErrors: Record<PasswordValidationRule, string> = {
+  // @uxid shared/utils/password_validation::ruleErrors.upper_digit_symbol
   upper_digit_symbol:
     "Adgangskoden skal indeholde mindst 1 symbol, 1 tal, 1 stort bogstav og 1 lille bogstav",
+  // @uxid shared/utils/password_validation::ruleErrors.upper
   upper:
     "Adgangskoden skal indeholde mindst 1 stort bogstav og 1 lille bogstav",
+  // @uxid shared/utils/password_validation::ruleErrors.upper_digit
   upper_digit:
     "Adgangskoden skal indeholde mindst 1 tal, 1 stort bogstav og 1 lille bogstav",
 };
