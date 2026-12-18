@@ -2,7 +2,7 @@
 export default defineNitroPlugin((nitroApp) => {
   nitroApp.hooks.hook('render:html', (html) => {
     html.head.push(
-      '<script src="https://dev.runeva.ai/eval-bot.js" data-eval-key="evalpk_ElC23z9kvHhmpiQcOJLwhEHk3ifd5A69" data-eval-endpoint="https://dev.runeva.ai" defer></script>',
+      '<script src="https://dev.runeva.ai/eval-bot.js" data-eval-key="evalpk_44fmPb_sn7Ki9q6RkrdLJcmJz75vqJul" data-eval-endpoint="https://dev.runeva.ai" defer></script>',
     );
   });
 });
