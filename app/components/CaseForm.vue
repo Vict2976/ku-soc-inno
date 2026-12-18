@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseForm.vue::CaseForm -->
 <template>
   <UForm
     :schema="createCaseSchema"

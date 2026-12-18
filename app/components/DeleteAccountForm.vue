@@ -1,3 +1,4 @@
+<!-- @uxid app/components/DeleteAccountForm.vue::DeleteAccountForm -->
 <template>
   <div>
     <div>

@@ -1,3 +1,4 @@
+<!-- @uxid app/components/ChangePasswordForm.vue::ChangePasswordForm -->
 <template>
   <div class="flex flex-col gap-6">
     <div>

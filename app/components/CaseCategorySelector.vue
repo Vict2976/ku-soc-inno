@@ -1,3 +1,4 @@
+<!-- @uxid app/components/CaseCategorySelector.vue::CaseCategorySelector -->
 <template>
   <div class="w-full max-w-md space-y-4">
     <div v-if="value.length > 0" class="flex gap-2">
