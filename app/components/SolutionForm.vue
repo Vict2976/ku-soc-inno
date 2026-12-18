@@ -1,3 +1,4 @@
+// @uxid app/components/SolutionForm.vue::SolutionForm
 <template>
   <UForm
     :schema="createSolutionSchema"

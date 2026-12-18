@@ -1,3 +1,4 @@
+// @uxid app/components/ChangeEmailForm.vue::ChangeEmailForm
 <template>
   <div class="flex flex-col gap-6">
     <div>
