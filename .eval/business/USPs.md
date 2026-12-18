@@ -13,7 +13,7 @@ A web application for collaborating on, sharing, and archiving sociological case
 ## Coverage
 
 - **Statements linked to code:** 0 of 1 · usp: 0/1
-- **Artifacts reached from the business:** 0 of 202 linkable artifacts in the scan
+- **Artifacts reached from the business:** 0 of 203 linkable artifacts in the scan
 - **How the links were made:** candidates from names, paths, routes and endpoints in your own code, confirmed by the model.
 
 ### Reach by area
@@ -29,6 +29,7 @@ A web application for collaborating on, sharing, and archiving sociological case
 - Account needs verification: 0 of 1
 - Create account: 0 of 1
 - Login: 0 of 1
+- Plugins: 0 of 1
 - Profile: 0 of 1
 - Reset password: 0 of 1
 
